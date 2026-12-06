@@ -1,0 +1,10 @@
+# Dependensi aplikasi Streamlit (Python 3.11). Tanpa TensorFlow.
+# Torch versi CPU agar ukuran instalasi kecil di Streamlit Community Cloud.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.4
+transformers>=4.46,<6
+huggingface_hub>=0.25
+streamlit>=1.39
+plotly>=5.24
+pandas>=2.2
+numpy>=1.26

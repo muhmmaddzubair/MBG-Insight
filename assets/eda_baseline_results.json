@@ -1,0 +1,230 @@
+{
+  "raw_shape": [
+    5035,
+    9
+  ],
+  "columns": [
+    "Comment ID",
+    "Comment Link",
+    "Commenter Name",
+    "Commenter ID",
+    "Comment",
+    "Likes",
+    "Cleaned Comment",
+    "Sentiment",
+    "Confidence Score"
+  ],
+  "missing": {
+    "Comment ID": 0,
+    "Comment Link": 0,
+    "Commenter Name": 0,
+    "Commenter ID": 0,
+    "Comment": 0,
+    "Likes": 0,
+    "Cleaned Comment": 0,
+    "Sentiment": 0,
+    "Confidence Score": 0
+  },
+  "raw_label_counts": {
+    "negative": 3473,
+    "positive": 1137,
+    "neutral": 425
+  },
+  "dup_comment_id": 1,
+  "dup_cleaned_comment_raw": 39,
+  "unique_videos": 1,
+  "unique_commenters": 4431,
+  "html_entity_rows": 342,
+  "confidence_lt_0_6": 452,
+  "confidence_mean_by_label": {
+    "negative": 0.922,
+    "neutral": 0.778,
+    "positive": 0.837
+  },
+  "cleaning_log": {
+    "rows_raw": 5035,
+    "invalid_labels": 0,
+    "empty_after_normalize": 0,
+    "duplicates_removed": 39,
+    "rows_clean": 4996
+  },
+  "clean_label_counts": {
+    "Negatif": 3446,
+    "Netral": 420,
+    "Positif": 1130
+  },
+  "clean_label_pct": {
+    "Negatif": 68.98,
+    "Netral": 8.41,
+    "Positif": 22.62
+  },
+  "imbalance_ratio_max_min": 8.2,
+  "words_quantiles": {
+    "0.5": 18.0,
+    "0.9": 61.0,
+    "0.95": 90.0,
+    "0.99": 188.3
+  },
+  "words_max": 1485,
+  "words_median_by_label": {
+    "Negatif": 20.0,
+    "Netral": 9.0,
+    "Positif": 18.0
+  },
+  "rows_le_2_words": 159,
+  "rows_gt_128_words": 125,
+  "examples": {
+    "Negatif": [
+      {
+        "text": "Coba mahasiswa di LIBATKAN jadi pengawas pelaksanaan MBG.. masukkan dalam program KKN di perguruan2 tinggi seluruh INDONESIA...",
+        "Confidence Score": 0.824
+      },
+      {
+        "text": "Yang benar itu MBG ditutup saja titik ,tfdk usah banyak narasi utk mempertahankan rakat sdh terlalu menderita gara gara MBG dan kdmp",
+        "Confidence Score": 0.983
+      },
+      {
+        "text": "percuma yang mengkorupsi paling2 dihukum sangat ringan, maklum tidak ada uu dari dpr, ayo Puan Maha Rani, buat uu mbg mulaimsekarang, kok minta pertanggungan presiden,",
+        "Confidence Score": 0.956
+      }
+    ],
+    "Netral": [
+      {
+        "text": "Tapi dugaan kata nya di daerah ku kalo mau masuk jadi pegawai dapur Mbg bayar pas lebaran idul Fitri kemarin aku denger ada yg cerita",
+        "Confidence Score": 0.455
+      },
+      {
+        "text": "Surpe di kampung jangan dikota surpe mendadak seprti kdm sidak",
+        "Confidence Score": 0.91
+      },
+      {
+        "text": "Kalau bisa hapus juga program kdmp kalau bisa",
+        "Confidence Score": 0.988
+      }
+    ],
+    "Positif": [
+      {
+        "text": "Good job,,, salah satu elite yang saya suka,,, semoga kalian para mahasiswa pemikiran kalian terbuka,,,",
+        "Confidence Score": 0.974
+      },
+      {
+        "text": "Setiap kebijakan pasti ada plus minusnya,perbaiki yg kurang lanjutkan yg baik",
+        "Confidence Score": 0.608
+      },
+      {
+        "text": "Niatan baik pemerintah Harus didukung seluruh pihak dengan tdk korupsi",
+        "Confidence Score": 0.954
+      }
+    ]
+  },
+  "split_counts": {
+    "train": {
+      "Negatif": 2412,
+      "Netral": 294,
+      "Positif": 790
+    },
+    "val": {
+      "Negatif": 517,
+      "Netral": 63,
+      "Positif": 170
+    },
+    "test": {
+      "Negatif": 517,
+      "Netral": 63,
+      "Positif": 170
+    }
+  },
+  "split_sizes": {
+    "train": 3496,
+    "val": 750,
+    "test": 750
+  },
+  "leakage_text_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "commenters_in_train_and_test": 102,
+  "test_rows_with_commenter_in_train": 113,
+  "baseline_selected_by_val": "tfidf_lr_balanced",
+  "baseline_best_report": "              precision    recall  f1-score   support\n\n     Negatif     0.8510    0.8395    0.8452       517\n      Netral     0.3827    0.4921    0.4306        63\n     Positif     0.6855    0.6412    0.6626       170\n\n    accuracy                         0.7653       750\n   macro avg     0.6397    0.6576    0.6461       750\nweighted avg     0.7741    0.7653    0.7690       750\n",
+  "baseline_best_confusion": [
+    [
+      434,
+      39,
+      44
+    ],
+    [
+      26,
+      31,
+      6
+    ],
+    [
+      50,
+      11,
+      109
+    ]
+  ],
+  "baseline": {
+    "tfidf_lr_no_weight": {
+      "val": {
+        "accuracy": 0.7853,
+        "macro_f1": 0.5359,
+        "per_class_f1": {
+          "Negatif": 0.8662,
+          "Netral": 0.1429,
+          "Positif": 0.5985
+        }
+      },
+      "test": {
+        "accuracy": 0.7973,
+        "macro_f1": 0.5396,
+        "per_class_f1": {
+          "Negatif": 0.8748,
+          "Netral": 0.0845,
+          "Positif": 0.6595
+        }
+      }
+    },
+    "tfidf_lr_balanced": {
+      "val": {
+        "accuracy": 0.7867,
+        "macro_f1": 0.6777,
+        "per_class_f1": {
+          "Negatif": 0.8629,
+          "Netral": 0.5035,
+          "Positif": 0.6667
+        }
+      },
+      "test": {
+        "accuracy": 0.7653,
+        "macro_f1": 0.6461,
+        "per_class_f1": {
+          "Negatif": 0.8452,
+          "Netral": 0.4306,
+          "Positif": 0.6626
+        }
+      }
+    },
+    "majority_class": {
+      "val": {
+        "accuracy": 0.6893,
+        "macro_f1": 0.272,
+        "per_class_f1": {
+          "Negatif": 0.8161,
+          "Netral": 0.0,
+          "Positif": 0.0
+        }
+      },
+      "test": {
+        "accuracy": 0.6893,
+        "macro_f1": 0.272,
+        "per_class_f1": {
+          "Negatif": 0.8161,
+          "Netral": 0.0,
+          "Positif": 0.0
+        }
+      }
+    }
+  }
+}

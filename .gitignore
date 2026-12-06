@@ -1,0 +1,19 @@
+# lingkungan & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+# kredensial
+.env
+.streamlit/secrets.toml
+# bobot model (disimpan di Hugging Face Hub, bukan GitHub)
+*.safetensors
+*.bin
+*.pt
+*.pth
+outputs/
+mbg-indobert/
+# data mentah (unduh dari Kaggle)
+data/
